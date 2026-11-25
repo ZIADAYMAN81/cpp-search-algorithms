@@ -1,5 +1,7 @@
 # Search Algorithms in C++: N-Queens Recommender and Game-Tree Solver
 
+[![tests](https://github.com/ZIADAYMAN81/cpp-search-algorithms/actions/workflows/tests.yml/badge.svg)](https://github.com/ZIADAYMAN81/cpp-search-algorithms/actions/workflows/tests.yml)
+
 > Analysis of Algorithms coursework, The British University in Egypt, 2025. Author: Ziad Ayman.
 
 Two classic search problems solved **without recursion**, using explicit stacks, in modern C++17, with a CMake build, command-line apps and a self-contained test suite.
@@ -48,3 +50,6 @@ tests/     tests.cpp                      # framework-free test runner
 
 ## Tech stack
 C++17 · STL (stack, unordered_map, optional) · CMake · MSVC / GCC / Clang
+
+## License
+MIT, see [LICENSE](LICENSE).
