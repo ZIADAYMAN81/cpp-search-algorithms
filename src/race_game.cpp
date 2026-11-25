@@ -3,6 +3,7 @@
 #include <functional>
 #include <sstream>
 #include <stack>
+#include <utility>
 
 namespace race {
 
@@ -56,13 +57,14 @@ bool winsRecursive(const State& s) {
 
 bool Solver::wins(const State& root) {
     struct Frame {
+        explicit Frame(State s) : state(std::move(s)) {}
         State state;
         std::vector<State> children;
         std::size_t next = 0;
         bool expanded = false;
     };
     std::stack<Frame> st;
-    st.push({root});
+    st.emplace(root);
     bool lastResult = false;
     bool haveResult = false;
 
@@ -94,7 +96,7 @@ bool Solver::wins(const State& root) {
             lastResult = false; haveResult = true; st.pop(); continue;
         }
         State child = f.children[f.next++];
-        st.push({std::move(child)});
+        st.emplace(std::move(child));
     }
     return lastResult;
 }
