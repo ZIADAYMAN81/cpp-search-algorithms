@@ -6,6 +6,8 @@
 
 Two classic search problems solved **without recursion**, using explicit stacks, in modern C++17, with a CMake build, command-line apps and a self-contained test suite.
 
+![A chessboard with the recommended next queen, and four positions from a race game the solver wins for Red](docs/boards.png)
+
 ## 1. N-Queens move recommender
 Given an N × N board with some queens already placed, recommend the **next queen to place** so that the position can still be completed, or report that no solution is reachable.
 
